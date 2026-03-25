@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#00609e" />
+    <meta
+      name="description"
+      content="LIFT Academy — clases de inglés accesibles, conversación y preparación para la ciudadanía para hispanohablantes en Connecticut."
+    />
+    <title>LIFT Academy</title>
+    <link rel="icon" href="assets/img/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="assets/css/app.css" />
+  </head>
+  <body data-page="home">
+    <div class="layout">
+      <a class="skip" href="#main">Saltar al contenido</a>
+      <header class="site-header">
+        <div class="wrap site-header__inner">
+          <a href="index.html" class="logo" aria-label="LIFT Academy inicio">
+            <img
+              src="assets/img/logo.webp"
+              width="360"
+              height="120"
+              alt="LIFT Academy"
+              decoding="async"
+            />
+          </a>
+          <nav class="nav-desktop" aria-label="Principal">
+            <a href="index.html" aria-current="page" data-i18n="nav.home"
+              >Inicio</a
+            >
+            <a href="services.html" data-i18n="nav.services">Servicios</a>
+            <a href="about.html" data-i18n="nav.about">Nosotros</a>
+            <a href="contact.html" data-i18n="nav.contact">Contacto</a>
+          </nav>
+          <div class="header-actions">
+            <div
+              class="lang-toggle"
+              role="group"
+              aria-label="Elegir idioma"
+            >
+              <button type="button" data-lang="en" aria-pressed="false">
+                <span data-i18n="lang.en">EN</span>
+              </button>
+              <button type="button" data-lang="es" aria-pressed="true">
+                <span data-i18n="lang.es">ES</span>
+              </button>
+            </div>
+            <a
+              class="btn btn--primary"
+              href="register.html"
+              data-i18n="nav.register"
+              >Registrarse</a
+            >
+          </div>
+          <button
+            type="button"
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Abrir menú"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+        <nav id="mobile-nav" class="nav-mobile wrap" aria-label="Móvil">
+          <a href="index.html" aria-current="page" data-i18n="nav.home">Inicio</a>
+          <a href="services.html" data-i18n="nav.services">Servicios</a>
+          <a href="about.html" data-i18n="nav.about">Nosotros</a>
+          <a href="contact.html" data-i18n="nav.contact">Contacto</a>
+          <div class="lang-toggle" role="group" aria-label="Elegir idioma">
+            <button type="button" data-lang="en" aria-pressed="false">
+              <span data-i18n="lang.en">EN</span>
+            </button>
+            <button type="button" data-lang="es" aria-pressed="true">
+              <span data-i18n="lang.es">ES</span>
+            </button>
+          </div>
+          <a
+            class="btn btn--primary"
+            href="register.html"
+            data-i18n="nav.register"
+            >Registrarse</a
+          >
+        </nav>
+      </header>
+
+      <main id="main">
+        <section class="hero hero--split" aria-labelledby="hero-title">
+          <div class="wrap hero__grid">
+            <div class="hero__content">
+              <p class="hero__pill" data-i18n="home.hero.eyebrow">
+                Latinos mejorando la fluidez juntos
+              </p>
+              <h1 id="hero-title" data-i18n="home.hero.title">LIFT Academy</h1>
+              <p class="hero__tagline" data-i18n="home.hero.tagline">
+                Inglés que abre puertas — en el trabajo, la ciudadanía y la vida
+                diaria.
+              </p>
+              <ul class="hero__chips" aria-label="Destacados">
+                <li data-i18n="home.chip1">Grupos reducidos</li>
+                <li data-i18n="home.chip2">Todos los niveles</li>
+                <li data-i18n="home.chip3">Preparación ciudadanía</li>
+              </ul>
+              <div class="hero__actions">
+                <a
+                  class="btn btn--primary"
+                  href="register.html"
+                  data-i18n="home.hero.cta"
+                  >Registrarse</a
+                >
+                <a
+                  class="btn btn--hero-secondary"
+                  href="contact.html"
+                  data-i18n="nav.contact"
+                  >Contacto</a
+                >
+              </div>
+            </div>
+            <div class="hero__visual">
+              <div class="hero__visual-inner">
+                <div class="hero__accent" aria-hidden="true"></div>
+                <div class="hero__frame">
+                  <img
+                    src="assets/img/building.webp"
+                    width="768"
+                    height="510"
+                    alt=""
+                    fetchpriority="high"
+                    decoding="async"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="wrap">
+            <div class="intro-block">
+              <div class="section__head" style="margin-bottom: 1rem">
+                <h2 data-i18n="home.intro.title">
+                  Tu camino hacia un inglés seguro
+                </h2>
+              </div>
+              <p class="lead" data-i18n="home.intro.body">
+                Bienvenido a LIFT Academy, donde el idioma es una oportunidad,
+                no una barrera.
+              </p>
+              <p class="intro-meta" data-i18n="home.intro.meta">
+                Llame antes de visitar · 203-300-0999 · Danbury, CT
+              </p>
+              <p style="margin-top: 1.25rem">
+                <a
+                  class="btn btn--primary"
+                  href="register.html"
+                  data-i18n="home.intro.cta"
+                  >Comenzar registro</a
+                >
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--tight services-pillars">
+          <div class="wrap">
+            <div class="section__head">
+              <h2 data-i18n="home.services.title">Programas pensados para ti</h2>
+              <p data-i18n="home.services.lead">
+                Rutas claras desde los primeros pasos hasta la comunicación
+                avanzada.
+              </p>
+            </div>
+            <div class="pillar-grid">
+              <article class="pillar-card">
+                <div class="pillar-card__rail" aria-hidden="true"></div>
+                <div class="pillar-card__content">
+                  <h3 data-i18n="svc.beginner">Principiante</h3>
+                  <p data-i18n="svc.beginner.desc">
+                    Base sólida en gramática, vocabulario y comunicación
+                    cotidiana.
+                  </p>
+                </div>
+              </article>
+              <article class="pillar-card">
+                <div class="pillar-card__rail pillar-card__rail--mid" aria-hidden="true"></div>
+                <div class="pillar-card__content">
+                  <h3 data-i18n="svc.intermediate">Intermedio</h3>
+                  <p data-i18n="svc.intermediate.desc">
+                    Oraciones más claras, más vocabulario y más confianza al
+                    hablar.
+                  </p>
+                </div>
+              </article>
+              <article class="pillar-card">
+                <div class="pillar-card__rail pillar-card__rail--end" aria-hidden="true"></div>
+                <div class="pillar-card__content">
+                  <h3 data-i18n="svc.advanced">Avanzado</h3>
+                  <p data-i18n="svc.advanced.desc">
+                    Perfecciona gramática, comunicación profesional y matices.
+                  </p>
+                </div>
+              </article>
+              <article class="pillar-card">
+                <div class="pillar-card__rail" aria-hidden="true"></div>
+                <div class="pillar-card__content">
+                  <h3 data-i18n="svc.oneone">Clases individuales</h3>
+                  <p data-i18n="svc.oneone.desc">
+                    Lecciones privadas adaptadas a tus metas y horario.
+                  </p>
+                </div>
+              </article>
+              <article class="pillar-card">
+                <div class="pillar-card__rail pillar-card__rail--mid" aria-hidden="true"></div>
+                <div class="pillar-card__content">
+                  <h3 data-i18n="svc.speaking">Conversación</h3>
+                  <p data-i18n="svc.speaking.desc">
+                    Práctica en vivo para pronunciación, fluidez y diálogo real.
+                  </p>
+                </div>
+              </article>
+              <article class="pillar-card">
+                <div class="pillar-card__rail pillar-card__rail--end" aria-hidden="true"></div>
+                <div class="pillar-card__content">
+                  <h3 data-i18n="svc.citizen">Preparación ciudadanía</h3>
+                  <p data-i18n="svc.citizen.desc">
+                    Cívica, historia, gobierno y simulacros de entrevista para el
+                    examen de naturalización.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="section section--tight additional-services"
+          aria-labelledby="addon-title"
+        >
+          <div class="wrap">
+            <div class="section__head">
+              <h2 id="addon-title" data-i18n="addon.section.title">
+                Servicios adicionales
+              </h2>
+              <p data-i18n="addon.section.lead">
+                Atención personalizada en español: empresas, impuestos, DMV,
+                traducciones y más.
+              </p>
+            </div>
+            <div class="pillar-grid">
+              <article class="pillar-card">
+                <div class="pillar-card__rail" aria-hidden="true"></div>
+                <div class="pillar-card__content">
+                  <span class="pillar-card__emoji" aria-hidden="true">🏢</span>
+                  <h3 data-i18n="addon.biz.title">
+                    Constitución de empresas (LLC y EIN)
+                  </h3>
+                  <p data-i18n="addon.biz.desc">
+                    Apoyo para formar su LLC y tramitar el número federal del
+                    empleador (EIN).
+                  </p>
+                </div>
+              </article>
+              <article class="pillar-card">
+                <div class="pillar-card__rail pillar-card__rail--mid" aria-hidden="true"></div>
+                <div class="pillar-card__content">
+                  <span class="pillar-card__emoji" aria-hidden="true">📄</span>
+                  <h3 data-i18n="addon.tax.title">Declaración de impuestos</h3>
+                  <p data-i18n="addon.tax.desc">
+                    Preparación y declaración de impuestos personales y de
+                    pequeños negocios.
+                  </p>
+                </div>
+              </article>
+              <article class="pillar-card">
+                <div class="pillar-card__rail pillar-card__rail--end" aria-hidden="true"></div>
+                <div class="pillar-card__content">
+                  <span class="pillar-card__emoji" aria-hidden="true">🆔</span>
+                  <h3 data-i18n="addon.itin.title">Asistencia con ITIN</h3>
+                  <p data-i18n="addon.itin.desc">
+                    Ayuda para solicitar o renovar el número de identificación
+                    del contribuyente (ITIN).
+                  </p>
+                </div>
+              </article>
+              <article class="pillar-card">
+                <div class="pillar-card__rail" aria-hidden="true"></div>
+                <div class="pillar-card__content">
+                  <span class="pillar-card__emoji" aria-hidden="true">📜</span>
+                  <h3 data-i18n="addon.ctreg.title">Registro y licencias en CT</h3>
+                  <p data-i18n="addon.ctreg.desc">
+                    Registro de negocios en Connecticut y apoyo con licencias
+                    profesionales.
+                  </p>
+                </div>
+              </article>
+              <article class="pillar-card">
+                <div class="pillar-card__rail pillar-card__rail--mid" aria-hidden="true"></div>
+                <div class="pillar-card__content">
+                  <span class="pillar-card__emoji" aria-hidden="true">🚗</span>
+                  <h3 data-i18n="addon.dmv.title">Citas en el DMV</h3>
+                  <p data-i18n="addon.dmv.desc">
+                    Coordinación de citas y preparación para trámites en el DMV
+                    de Connecticut.
+                  </p>
+                </div>
+              </article>
+              <article class="pillar-card">
+                <div class="pillar-card__rail pillar-card__rail--end" aria-hidden="true"></div>
+                <div class="pillar-card__content">
+                  <span class="pillar-card__emoji" aria-hidden="true">🌐</span>
+                  <h3 data-i18n="addon.translate.title">
+                    Traducciones profesionales
+                  </h3>
+                  <p data-i18n="addon.translate.desc">
+                    Traducción formal de documentos para trámites y uso
+                    cotidiano.
+                  </p>
+                </div>
+              </article>
+              <article class="pillar-card">
+                <div class="pillar-card__rail" aria-hidden="true"></div>
+                <div class="pillar-card__content">
+                  <span class="pillar-card__emoji" aria-hidden="true">✍️</span>
+                  <h3 data-i18n="addon.poa.title">Poderes notariales (Ecuador)</h3>
+                  <p data-i18n="addon.poa.desc">
+                    Elaboración de poderes notariales para trámites en Ecuador.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="addon-callout">
+              <p class="addon-callout__hint" data-i18n="addon.callout.hint">
+                ¿Preguntas sobre estos servicios? Llámenos — atención
+                personalizada en español.
+              </p>
+              <a
+                class="btn btn--primary addon-callout__btn"
+                href="tel:+12033000999"
+                data-i18n="addon.cta"
+                >Llamar al 203-300-0999</a
+              >
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="wrap">
+            <div class="cta-band">
+              <h2 data-i18n="home.cta.title">¿Listo para empezar?</h2>
+              <p data-i18n="home.cta.sub">
+                Cuéntanos tus objetivos — te orientamos en el siguiente paso.
+              </p>
+              <a
+                class="btn btn--primary"
+                href="register.html"
+                data-i18n="home.cta.btn"
+                >Abrir formulario de registro</a
+              >
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="wrap">
+          <small data-i18n="footer.line"
+            >Educación en inglés para la comunidad latina · Danbury, CT</small
+          >
+        </div>
+      </footer>
+    </div>
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>
